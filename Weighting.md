@@ -3,9 +3,8 @@
 * **Status:** Draft
 
 * **Requirements:**
- * All selection criteria should be used to weight EOs
- * The CA should have the possibility for the selection criteria to distinguish pass/fail and weighting
- * In open procedures only pass/fail are used in 2 stage procedures both are possible. In an open procedure the CA authority has to consider all tenders. The contract is awarded based on award criteria. 
+ * **In an open procedure the CA has to consider all tenders that pass the selection criteria.** The contract is awarded based on award criteria. 
+ * For two stage procedures for section C "Technical and professional ability" in selection criteria weighting should be possible. Section A/B/D in selection criteria are used as pass/fail
  * Weighting can be done either using percentage or points for one procedure
  * The CA should have a free text where they can describe the scoring methodology
  * The EO must have the possibility to answer the requirement in a free text
