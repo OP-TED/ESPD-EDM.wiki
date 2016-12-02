@@ -5,6 +5,7 @@
 * **Requirements:**
  * All selection criteria should be used to weight EOs
  * The CA should have the possibility for the selection criteria to distinguish pass/fail and weighting
+ * In open procedures only pass/fail are used in 2 stage procedures both are possible
  * Weighting can be done either using percentage or points for one procedure
  * The CA should have a free text where they can describe the scoring methodology
  * The EO must have the possibility to answer the requirement in a free text
