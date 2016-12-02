@@ -14,8 +14,8 @@
 ![](https://cloud.githubusercontent.com/assets/20335285/19119774/248c5402-8b21-11e6-9c48-11e5ef6d7ab3.png)
 
 * **Data model:**
-![ESPD response](https://cloud.githubusercontent.com/assets/16134316/19489575/1412018a-956c-11e6-832e-bd4c11c85f85.png)
 ![Criterion](https://cloud.githubusercontent.com/assets/16134316/19489466/af2a7a68-956b-11e6-8ade-eefd89a72503.png)
+![ESPD response](https://cloud.githubusercontent.com/assets/16134316/19489575/1412018a-956c-11e6-832e-bd4c11c85f85.png)
 
 * **XML Instance:**
 
