@@ -4,10 +4,17 @@
 
 * **Requirements:**
  * All selection criteria should be used to weight EOs
+ * The CA should have the possibility for the selection criteria to distinguish pass/fail and weighting
+ * Weighting can be done either using percentage or points for one procedure
+ * The CA should have a free text where they can describe the scoring methodology
+ * The EO must have the possibility to answer the requirement in a free text
+
 
 * **Mockup:**
 
 * **Data model:**
+![ESPD response](https://cloud.githubusercontent.com/assets/16134316/19489575/1412018a-956c-11e6-832e-bd4c11c85f85.png)
+![Criterion](https://cloud.githubusercontent.com/assets/16134316/19489466/af2a7a68-956b-11e6-8ade-eefd89a72503.png)
 
 * **XML Instance:**
 
