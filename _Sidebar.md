@@ -1,1 +1,1 @@
-Weighting
+Weithging
