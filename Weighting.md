@@ -3,8 +3,7 @@
 * **Status:** Draft
 
 * **Requirements:**
-
-** All selection criteria should be used to weight EOs
+ * All selection criteria should be used to weight EOs
 
 * **Mockup:**
 
