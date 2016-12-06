@@ -1,3 +1,8 @@
 # Welcome to the ESPD-EDM wiki!
 
+This section contains the latter solutions proposed by the MS and Stakeholders participating in the discussion group on the ESPD Exchange Data Model. 
 
+Each solution is marked as "Draft" or "Adopted":
+
++* Draft: Solution as agreed by the discussion group (MS and Stakeholders)
++* Adopted: Solution finally adopted by the MSP group (Multi-Stakeholder Group)
