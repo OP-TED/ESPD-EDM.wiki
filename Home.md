@@ -4,5 +4,5 @@ This section contains the latter solutions proposed by the MS and Stakeholders p
 
 Each solution is marked as "Draft" or "Adopted":
 
-+* Draft: Solution as agreed by the discussion group (MS and Stakeholders)
-+* Adopted: Solution finally adopted by the MSP group (Multi-Stakeholder Group)
+* *Draft*: Solution as agreed by the discussion group (MS and Stakeholders)
+* *Adopted*: Solution finally adopted by the MSP group (Multi-Stakeholder Group)
