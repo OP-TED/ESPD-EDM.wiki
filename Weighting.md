@@ -13,11 +13,36 @@
 
 * **Mockup:**
 ![weighting_mock-up](https://cloud.githubusercontent.com/assets/16134316/20927978/11686b12-bbc4-11e6-8207-3e63cdd0e317.png)
+
 * **Data model:**
-![Criterion](https://cloud.githubusercontent.com/assets/16134316/19489466/af2a7a68-956b-11e6-8ade-eefd89a72503.png)
-![ESPD response](https://cloud.githubusercontent.com/assets/16134316/19489575/1412018a-956c-11e6-832e-bd4c11c85f85.png)
+
+1) UML - Root element:
+![espdresponserootelement-v1 1 0](https://cloud.githubusercontent.com/assets/16134316/20928151/bb6e4c58-bbc4-11e6-8ae8-3b6989a0a6e0.png)
+
+2) UML - Criterion:
+![criterionelementuml-v1 1 0](https://cloud.githubusercontent.com/assets/16134316/20928240/330ea136-bbc5-11e6-80c1-b4d409d4a8f9.png)
+
+1) XSD - Root element:
+
+![image](https://cloud.githubusercontent.com/assets/16134316/20928318/97ea3c64-bbc5-11e6-92f2-de953a141e67.png)
+
+2) XSD - Criterion:
+
+![criterionelementxsd-v1 1 0](https://cloud.githubusercontent.com/assets/16134316/20928414/0116614a-bbc6-11e6-9103-6dfa8e99c924.png)
+
 
 * **XML Instance:**
 
- 
+1) Simplified Data Structure:
+
+![ds_technicalprofessionalcapabilitiesweightedcriterion-example](https://cloud.githubusercontent.com/assets/16134316/20928679/460794e4-bbc7-11e6-875e-767553f5ed2e.png)
+
+2) XML - Root element:
+
+![weightscoringmethodologydescription-xml](https://cloud.githubusercontent.com/assets/16134316/20928866/f9eb75ca-bbc7-11e6-80b2-95185fb1efd4.png)
+
+
+3) XML - Criterion:
+
+![criterionweightetal-xml](https://cloud.githubusercontent.com/assets/16134316/20928918/38be9192-bbc8-11e6-918e-99de9f4e0e6e.png)
 
