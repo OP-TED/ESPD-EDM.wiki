@@ -12,11 +12,18 @@
 
 
 * **Mockup:**
-![weighting_mock-up](https://cloud.githubusercontent.com/assets/16134316/20927978/11686b12-bbc4-11e6-8207-3e63cdd0e317.png)
+1) For the Contracting Authority:
+
+![weighting_mock-up_ca](https://cloud.githubusercontent.com/assets/16134316/20935212/1d4a54b2-bbde-11e6-9346-12cf0a05b854.png)
+
+2) For the Economic Operator:
+
+![weighting_mock-up_eo](https://cloud.githubusercontent.com/assets/16134316/20935213/1d4e0b20-bbde-11e6-81e8-8ba59bd54b5d.png)
 
 * **Data model:**
 
 1) UML - Root element:
+
 ![espdresponserootelement-v1 1 0](https://cloud.githubusercontent.com/assets/16134316/20928151/bb6e4c58-bbc4-11e6-8ae8-3b6989a0a6e0.png)
 
 2) UML - Criterion:
