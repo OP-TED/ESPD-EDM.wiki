@@ -7,7 +7,16 @@
 * The EO MUST express the Turnover as an Amount, and must specify the currency for that Amount (the default should be €, Euros).
 * For Turnovers "in the business covered by the contract" the EO MAY specify one or more Common Procurement Vocabulary codes to indicate the activities that were developed for that turnover.
 
-* **Mockup:**
+* **Mockups:**
+
+* Global Turnovers, CA viewpoint:
+
+![turnovers_ca](https://cloud.githubusercontent.com/assets/16134316/20937758/98d5abf4-bbe8-11e6-9e78-f3e87ec39aa8.png)
+
+* Global Turnovers, EO viewpoint:
+
+![turnovers_eo](https://cloud.githubusercontent.com/assets/16134316/20937746/93817a3e-bbe8-11e6-8e31-646cd869e720.png)
+
 
 * **Data model:**
 
