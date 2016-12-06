@@ -12,6 +12,7 @@
 
 
 * **Mockup:**
+
 1) For the Contracting Authority:
 
 ![weighting_mock-up_ca](https://cloud.githubusercontent.com/assets/16134316/20935212/1d4a54b2-bbde-11e6-9346-12cf0a05b854.png)
