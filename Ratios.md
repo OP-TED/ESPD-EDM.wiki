@@ -1,4 +1,4 @@
-* **## User story:** As a CA I would like to be able to assess the economic and financial standing of the Economic Operators (EO) for which I would need to be able to require the EOs provide different types of financial ratios for the past N years.
+* **## User story:##** As a CA I would like to be able to assess the economic and financial standing of the Economic Operators (EO) for which I would need to be able to require the EOs provide different types of financial ratios for the past N years.
 
 * **## Status:** Draft
 
