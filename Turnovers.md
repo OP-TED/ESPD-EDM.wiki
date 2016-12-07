@@ -42,11 +42,11 @@ The data model is not affected. But the XML instance (data structure) is. See be
 
 * **XML Instance:**
 
-+ 1) General Turnover: The screen-capture below shows a fragment of the XML example (first turnover) for a General Turnover. A  complete distribution with the entire XML file will distributed once the discussions finished:
+1) General Turnover: The screen-capture below shows a fragment of the XML example (first turnover) for a General Turnover. A  complete distribution with the entire XML file will distributed once the discussions finished:
 
 ![xml_generalturnover](https://cloud.githubusercontent.com/assets/16134316/20962436/907e6eb0-bc69-11e6-80bd-cb30fec4e0ee.png)
 
-+ 2) Specific Turnover The screen-capture below shows a fragment of the XML example for a Specific Turnover. A  complete distribution with the entire XML file will distributed once the discussions finished (ZOOM IN to enhance readability):
+2) Specific Turnover The screen-capture below shows a fragment of the XML example for a Specific Turnover. A  complete distribution with the entire XML file will distributed once the discussions finished (ZOOM IN to enhance readability):
 
 ![xml_specificturnover](https://cloud.githubusercontent.com/assets/16134316/20963371/5ba3d154-bc6d-11e6-894c-70c8fea76e1c.png)
 
