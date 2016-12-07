@@ -17,8 +17,18 @@
 
 ![turnovers_eo](https://cloud.githubusercontent.com/assets/16134316/20937746/93817a3e-bbe8-11e6-8e31-646cd869e720.png)
 
+* Specific Turnovers, CA viewpoint:
+
+![specificturnovers_ca](https://cloud.githubusercontent.com/assets/16134316/20959630/4017cff0-bc5c-11e6-8d2e-4a3aeddfccbf.png)
+
+
+* Specific Turnovers, EO viewpoint:
+
+![specificturnovers_eo](https://cloud.githubusercontent.com/assets/16134316/20960515/192e2efc-bc61-11e6-88fe-3ac3a69fa022.png)
 
 * **Data model:**
+
+The data model is not affected. But the XML instance (data structure) is. See below.
 
 * **XML Instance:**
 
