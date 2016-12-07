@@ -32,11 +32,11 @@ The data model is not affected. But the XML instance (data structure) is. See be
 
 * **Data Structure for the XML instantiation:**
 
-** 1) Turnover General:
+* 1) Turnover General:
 
 ![ds_turnovergeneral](https://cloud.githubusercontent.com/assets/16134316/20961438/49dfa608-bc65-11e6-8f5e-3a410c629d94.png)
 
-** 2) Turnover Specific:
+* 2) Turnover Specific:
 
 ![ds_turnoverspecific](https://cloud.githubusercontent.com/assets/16134316/20961439/49e0641c-bc65-11e6-91e6-6277136a9111.png)
 
