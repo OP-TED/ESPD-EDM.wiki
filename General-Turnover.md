@@ -11,11 +11,11 @@
 
 * CA viewpoint:
 
-![turnovers_ca](https://cloud.githubusercontent.com/assets/16134316/20937758/98d5abf4-bbe8-11e6-9e78-f3e87ec39aa8.png)
+![mu_turnovergeneral_ca](https://cloud.githubusercontent.com/assets/16134316/21187591/ca2e0562-c218-11e6-96d7-cbbe69b2a889.png)
 
 * EO viewpoint:
 
-![turnovers_eo](https://cloud.githubusercontent.com/assets/16134316/20937746/93817a3e-bbe8-11e6-8e31-646cd869e720.png)
+![mu_turnovergeneral_eo](https://cloud.githubusercontent.com/assets/16134316/21187626/ee1a71d6-c218-11e6-919a-6739c8b785fb.png)
 
 * **Data model:**
 
