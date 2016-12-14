@@ -10,7 +10,25 @@
 
 * **Mockups:**
 
+* CA viewpoint:
+
+![mu_financialratio_ca](https://cloud.githubusercontent.com/assets/16134316/21138418/447c6958-c12e-11e6-95a8-0e95613740b2.png)
+
+* EO viewpoint:
+
+![mu_financialratio_eo](https://cloud.githubusercontent.com/assets/16134316/21151770/f429aae8-c163-11e6-85e9-12af90439e2a.png)
+
 * **Data model:**
+
+* UML Diagram:
+
+![uml_requirement](https://cloud.githubusercontent.com/assets/16134316/21133465/33e94724-c119-11e6-8e84-84e861b78ab7.png)
+
+* XSD Diagram:
+
+The XSD Schema corresponding to the above UML diagram looks like the one below. Please notice that the Requirement attribute ResponseDataType has been converted into a element name ExpectedDataType (inside the Requirement complex element).
+
+![xsd_requirement](https://cloud.githubusercontent.com/assets/16134316/21179194/4de5e670-c1f3-11e6-87a7-6e05c8b11cd7.png)
 
 * **XML Instance:**
 
