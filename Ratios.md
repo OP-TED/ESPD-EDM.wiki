@@ -10,11 +10,11 @@
 
 * **Mockups:**
 
-** CA viewpoint:
+CA viewpoint:
 
 ![mu_financialratio_ca](https://cloud.githubusercontent.com/assets/16134316/21219050/6339db60-c2b3-11e6-8564-0cde97e019b1.png)
 
-* EO viewpoint:
+EO viewpoint:
 
 ![mu_financialratio_eo](https://cloud.githubusercontent.com/assets/16134316/21219033/527d70ca-c2b3-11e6-8c1e-84509a01ec5f.png)
 
