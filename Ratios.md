@@ -12,23 +12,27 @@
 
 CA viewpoint:
 
-![mu_financialratio_ca](https://cloud.githubusercontent.com/assets/16134316/21219050/6339db60-c2b3-11e6-8564-0cde97e019b1.png)
+![mu_financialratio_ca](https://cloud.githubusercontent.com/assets/16134316/21236498/8b16ef9a-c2fb-11e6-86b6-27c746bc43be.png)
 
 EO viewpoint:
 
-![mu_financialratio_eo](https://cloud.githubusercontent.com/assets/16134316/21219033/527d70ca-c2b3-11e6-8c1e-84509a01ec5f.png)
+![mu_financialratio_eo](https://cloud.githubusercontent.com/assets/16134316/21236536/b26d5f7a-c2fb-11e6-8181-7fe989cf8ea3.png)
 
 * **Data model:**
 
 * UML Diagram:
 
-![uml_requirement](https://cloud.githubusercontent.com/assets/16134316/21133465/33e94724-c119-11e6-8e84-84e861b78ab7.png)
+![uml_requirement](https://cloud.githubusercontent.com/assets/16134316/21235638/e1415bc0-c2f7-11e6-983a-be73ceb71a13.png)
 
 * XSD Diagram:
 
 The XSD Schema corresponding to the above UML diagram looks like the one below. Please notice that the Requirement attribute ResponseDataType has been converted into a element name ExpectedDataType (inside the Requirement complex element).
 
 ![xsd_requirement](https://cloud.githubusercontent.com/assets/16134316/21179194/4de5e670-c1f3-11e6-87a7-6e05c8b11cd7.png)
+
+* **Data Structure for the XML instantiation:**
+
+![df_financialratio](https://cloud.githubusercontent.com/assets/16134316/21236846/df8f030e-c2fc-11e6-935b-7a6b05a667d0.png)
 
 * **XML Instance:**
 
