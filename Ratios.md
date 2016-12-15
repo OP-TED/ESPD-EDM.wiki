@@ -12,11 +12,11 @@
 
 * CA viewpoint:
 
-![mu_financialratio_ca](https://cloud.githubusercontent.com/assets/16134316/21138418/447c6958-c12e-11e6-95a8-0e95613740b2.png)
+![mu_financialratio_ca](https://cloud.githubusercontent.com/assets/16134316/21219050/6339db60-c2b3-11e6-8564-0cde97e019b1.png)
 
 * EO viewpoint:
 
-![mu_financialratio_eo](https://cloud.githubusercontent.com/assets/16134316/21151770/f429aae8-c163-11e6-85e9-12af90439e2a.png)
+![mu_financialratio_eo](https://cloud.githubusercontent.com/assets/16134316/21219033/527d70ca-c2b3-11e6-8c1e-84509a01ec5f.png)
 
 * **Data model:**
 
