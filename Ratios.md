@@ -32,5 +32,5 @@ The XSD Schema corresponding to the above UML diagram looks like the one below. 
 
 * **XML Instance:**
 
-![xml_financialratio](https://cloud.githubusercontent.com/assets/16134316/21181221/2a72c8ac-c1fd-11e6-9823-efa1451d1cbd.png)
+![xml_financialratio](https://cloud.githubusercontent.com/assets/16134316/21233763/ada27f08-c2f0-11e6-9201-576a06b15ae5.png)
 
