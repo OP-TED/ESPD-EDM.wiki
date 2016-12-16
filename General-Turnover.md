@@ -11,11 +11,11 @@
 
 * CA viewpoint:
 
-![mu_turnovergeneral_ca](https://cloud.githubusercontent.com/assets/16134316/21187591/ca2e0562-c218-11e6-96d7-cbbe69b2a889.png)
+![mu_turnovergeneral_ca](https://cloud.githubusercontent.com/assets/16134316/21259224/c8e50ade-c380-11e6-901d-e5d3fec99b5a.png)
 
 * EO viewpoint:
 
-![mu_turnovergeneral_eo](https://cloud.githubusercontent.com/assets/16134316/21187626/ee1a71d6-c218-11e6-919a-6739c8b785fb.png)
+![mu_turnovergeneral_eo](https://cloud.githubusercontent.com/assets/16134316/21259262/e334d3ec-c380-11e6-9d84-76fa06e16872.png)
 
 * **Data model:**
 
@@ -23,7 +23,7 @@ The data model is not affected. But the XML instance (data structure) is. See be
 
 * **Data Structure for the XML instantiation:**
 
-![ds_turnovergeneral](https://cloud.githubusercontent.com/assets/16134316/20961438/49dfa608-bc65-11e6-8f5e-3a410c629d94.png)
+![ds_turnovergeneral](https://cloud.githubusercontent.com/assets/16134316/21259183/9e4a9244-c380-11e6-8740-fb2904b9b1e1.png)
 
 * **XML Instance:**
 
