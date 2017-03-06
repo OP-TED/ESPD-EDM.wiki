@@ -1,9 +1,9 @@
 |===
 | ID | Title | To Do | In Progress | Done | Comments | Impacts on the EDM
-| https://github.com/ESPD/ESPD-EDM/issues/65[#65] | Part IV, Section C (Trade Secret) | x | | | | 
-| https://github.com/ESPD/ESPD-EDM/issues/64[#64] | | x | | | Duplicate. Please see issue #57. | 
-| https://github.com/ESPD/ESPD-EDM/issues/59[#59] | | x | | | Specific information about EO roles management in Finland. For global information regarding EO roles, please see issue #57. |
-| https://github.com/ESPD/ESPD-EDM/issues/57[#57] | | x | | | Please find the details of the final decision in https://github.com/ESPD/ESPD-EDM/wiki/5.-EO-roles |
+| https://github.com/ESPD/ESPD-EDM/issues/65[#65] | Part IV, Section C (Trade Secret) | | | x | | 
+| https://github.com/ESPD/ESPD-EDM/issues/64[#64] | | | | x | Duplicate. Please see issue #57. | 
+| https://github.com/ESPD/ESPD-EDM/issues/59[#59] | | | | x | Specific information about EO roles management in Finland. For global information regarding EO roles, please see issue #57. |
+| https://github.com/ESPD/ESPD-EDM/issues/57[#57] | | | | x | Please find the details of the final decision in https://github.com/ESPD/ESPD-EDM/wiki/5.-EO-roles |
 | https://github.com/ESPD/ESPD-EDM/issues/56[#56] | Regulated ESPD vs Self-contained ESPD | x | | | |
 | https://github.com/ESPD/ESPD-EDM/issues/51[#51] | ESPD inside Finland's eTendering system | x | | | |
 | https://github.com/ESPD/ESPD-EDM/issues/40[#40] | Part IV, Section B (Turnover) | x | | | |
