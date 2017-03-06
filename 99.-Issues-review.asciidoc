@@ -1,5 +1,5 @@
 |===
-| ID | Title | To Do | In Progress | Done | Comments | Impact
+| ID | Title | To Do | In Progress | Done | Comments | Impacts on the EDM
 | https://github.com/ESPD/ESPD-EDM/issues/65[#65] | Part IV, Section C (Trade Secret) | x | | | | 
 | https://github.com/ESPD/ESPD-EDM/issues/64[#64] | | x | | | Duplicate. Please see issue #57. | 
 | https://github.com/ESPD/ESPD-EDM/issues/59[#59] | | x | | | Specific information about EO roles management in Finland. For global information regarding EO roles, please see issue #57. |
