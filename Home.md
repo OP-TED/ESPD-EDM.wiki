@@ -7,4 +7,4 @@ Each solution is marked as "Draft" or "Adopted":
 * **Draft**: Solution as agreed by the discussion group (MS and Stakeholders)
 * **Agreed**: Solution finally adopted by the EXEP group (eProcurement Experts Group)
 
-[Issues Review Summary](https://github.com/ESPD/ESPD-EDM/blob/master/Issues%20review.xlsx)
+[Issues Review Summary](https://github.com/ESPD/ESPD-EDM/blob/master/Issues%20review_20170320.xlsx)
