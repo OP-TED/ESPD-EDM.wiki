@@ -1,10 +1,20 @@
-# Welcome to the ESPD-EDM wiki!
+## Introduction
+Article 59 of the new Public Procurement Directive 2014/24/EC introduced a new concept, the **European Single Procurement Document** (ESPD) which is a self-declaration document intended for preliminary evidence in a public procurement procedure. By mapping out equivalent certificates between Member States, the ESPD replaces certificates issued by public authorities or a third party involved in a procedure. It is thus a valuable facilitator for cross-border participation of a greater number of potential operators in public procurement procedures and a valuable tool for integrating the European Single Market.
 
-This section contains the latter solutions proposed by the MS and Stakeholders participating in the discussion group on the ESPD Exchange Data Model. 
+The European Commission (EC) has developed a data model and 'semantic assets' for the exchange of the ESPD between any Procurement stakeholder’s system. This Wiki aims to be a first landing point for organisations interested in using the model and assets in compliance with the Directive.
 
-Each solution is marked as "Draft" or "Adopted":
+## Road Map
 
-* **Draft**: Solution as agreed by the discussion group (MS and Stakeholders)
-* **Agreed**: Solution finally adopted by the EXEP group (eProcurement Experts Group)
+![ESPD Developing timeline](https://github.com/JosePedroRevenga/tasknproject/blob/master/ESPD_Meter.PNG)
 
-[Issues Review Summary](https://github.com/ESPD/ESPD-EDM/blob/master/Issues%20review_20170426.xlsx)
+## The Directive
+
+The model, named ESPD-EDM (standing for European Single Procurement Document - Exchange Data Model) defines two electronic (XML) documents:
+
+The **ESPD Request**, a document providing information about the contracting authority, the procurement procedure and the exclusion and selection criteria established for the procurement procedure.
+
+The **ESPD Response**, the document that is filled-in by the Economic Operators stating whether they fulfill or not the criteria required in the ESPDRequest, and providing the sources where evidences can be obtained to prove that the criteria are met.
+
+This guide is intended to facilitate the understanding of the model underlying the implementation of the ESPD Request and ESPD Response XML documents. With that objective in mind the reader is provided with examples and rules relating to how the content of ESPD XML document should look like and be processed.
+
+The content of the guide is mainly addressed to the development teams from the Member States, economic operators, information providers or any other party interested in understanding how the ESPD Exchange Data Model works and how to use it to produce XML instances of ESPD Request and ESPD Response documents.
