@@ -35,4 +35,4 @@
 * 2019-07-01:
   * [1st WGM Report](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/v2.1.1/FwC10649_ESPD_MS_Meetings_20190701_v1%200.pdf)
 
-**Archive**://github.com/ESPD/ESPD-EDM/blob/wgm-reports/v2.1.1/FwC10649_ESPD_MS_Meetings_20190701_v1%200.pdf)
+**Archive**:
