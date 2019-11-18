@@ -7,6 +7,13 @@ The European Commission (EC) has developed a data model and 'semantic assets' fo
 
 ![ESPD Developing timeline](https://github.com/ESPD/ESPD-EDM/blob/gh-pages/v2.1.0/images/ESPD_Meter_December_19.PNG)
 
+### Next v2.1.1 release (December 2019)
+
+**This version is currently under development and its precise release date is yet to be announced.**
+
+v2.1.1 will mainly focus on correcting minor errors and implementing the backwards-compatible-changes suggested by Member States and other Stakeholders in the ESPD-EDM in the GitHub [issues](https://github.com/ESPD/ESPD-EDM/issues) workspace.
+
+ESPD nomenclature for, now former, ESPD Regulated and ESPD Self-Contained will be changed to ESPD Basic and Extended, respectively.
 
 ## The Directive
 
