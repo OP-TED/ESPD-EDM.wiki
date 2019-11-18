@@ -1,6 +1,6 @@
-**[Introduction](https://github.com/JosePedroRevenga/tasknproject/wiki#introduction)**
-   * [Road Map](https://github.com/JosePedroRevenga/tasknproject/wiki#road-map)
-   * [The Directive](https://github.com/JosePedroRevenga/tasknproject/wiki#the-directive)
+**[Introduction](https://github.com/ESPD/ESPD-EDM/wiki#introduction)**
+   * [Road Map](https://github.com/ESPD/ESPD-EDM/wiki#road-map)
+   * [The Directive](https://github.com/ESPD/ESPD-EDM/wiki#the-directive)
 
 **Specifications**
    * UBL 2.2 Adoption
