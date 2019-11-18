@@ -5,7 +5,7 @@ The European Commission (EC) has developed a data model and 'semantic assets' fo
 
 ## Road Map
 
-![ESPD Developing timeline](https://github.com/JosePedroRevenga/tasknproject/blob/master/ESPD_Meter.PNG)
+
 
 ## The Directive
 
