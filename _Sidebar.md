@@ -3,8 +3,8 @@
    * [The Directive](https://github.com/ESPD/ESPD-EDM/wiki#the-directive)
 
 **Specifications**
-   * UBL 2.2 Adoption
-      * Distribution Package
+   * [UBL 2.2 Adoption](https://github.com/ESPD/ESPD-EDM/wiki/UBL-2.2-adoption)
+      * [Distribution Package](https://github.com/ESPD/ESPD-EDM/wiki/UBL-2.2-adoption)
    * ESPD Request & ESPD Response
    * Business Guide
    * Criteria
