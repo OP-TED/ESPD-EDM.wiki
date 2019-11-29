@@ -1,4 +1,4 @@
-This version of the eESPD, as the previous one (v2.1.0) makes the difference between “Basic” and “Extended” ESPD. 
+The eESPD, since v2.1.0, makes the difference between “Basic” and “Extended” ESPD. 
 
 **Basic ESPDs** are those XML document instances the structure and content of which are strictly adjusted to the terms expressed in the Annex 2 of the [Commission Implementing Regulation (EU) 2016/7](http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0007): Standard form for the European Single Procurement document (ESPD). 
 
