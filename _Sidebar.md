@@ -4,7 +4,7 @@
 
 **Specifications**
    * [UBL 2.2 Adoption](https://github.com/ESPD/ESPD-EDM/wiki/UBL-2.2-adoption)
-      * [Distribution Package](https://github.com/ESPD/ESPD-EDM/wiki/UBL-2.2-adoption)
+      * [Distribution Package](https://github.com/ESPD/ESPD-EDM/wiki/UBL-2.2-adoption#distribution-package)
    * ESPD Request & ESPD Response
    * Business Guide
    * Criteria
