@@ -30,7 +30,7 @@ If you need to well understand where the business rules come from and how they a
 
 * The [ESPD Test Cases](https://github.com/ESPD/ESPD-EDM/blob/2.1.1/docs/src/main/asciidoc/dist/doc/ESPD_TestCases.docx), where the ESPDint BIS rules are connected to each class and data element of the XML implementation Guide and "Test Cases" are defined as a previous step towards the specification of machine-readable rules (based on ISO-Schematron, see [Annex I: XML Validation](https://espd-edm.github.io/xml_guide.html#annex-i-xml-validation) of online documentation;
 
-* The [ESPD Test Cases Mapping]()https://github.com/ESPD/ESPD-EDM/blob/2.1.1/docs/src/main/asciidoc/dist/doc/ESPD_TestCases_mapping.docx, where every business rule (previously identified and describe in the other two documents) is mapped to specific elements of the ESPD XSD Schemas, the severity of the error is indicate, the text of the validation-result message for the validation report, etc.; |Information requirement:
+* The [ESPD Test Cases Mapping](https://github.com/ESPD/ESPD-EDM/blob/2.1.1/docs/src/main/asciidoc/dist/doc/ESPD_TestCases_mapping.docx), where every business rule (previously identified and describe in the other two documents) is mapped to specific elements of the ESPD XSD Schemas, the severity of the error is indicate, the text of the validation-result message for the validation report, etc.; |Information requirement:
 
 Beware that all theses documents do share the same business rule identifiers (e.g. tbrxx-yyy for Business Requirement Identifiers in ESPDInt, and BR-Type-Id#n for the Test Cases technical rules).
 If you need to well understand where the business rules come from and how they are implemented and executed you should read the following content in the order indicated:
