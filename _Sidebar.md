@@ -7,7 +7,7 @@
       * [Distribution Package](https://github.com/ESPD/ESPD-EDM/wiki/UBL-2.2-adoption#distribution-package)
    * [ESPD Basic & ESPD Extended](https://github.com/ESPD/ESPD-EDM/wiki/ESPD-Basic-&-ESPD-Extended)
    * [Business Guide](https://github.com/ESPD/ESPD-EDM/wiki/Business-Guide)
-   * Criteria
+   * [Criteria](https://github.com/ESPD/ESPD-EDM/wiki/Criteria)
    * Code Lists
    * XSD
    * Validation
