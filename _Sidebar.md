@@ -8,8 +8,8 @@
    * [ESPD Basic & ESPD Extended](https://github.com/ESPD/ESPD-EDM/wiki/ESPD-Basic-&-ESPD-Extended)
    * [Business Guide](https://github.com/ESPD/ESPD-EDM/wiki/Business-Guide)
    * [Criteria](https://github.com/ESPD/ESPD-EDM/wiki/Criteria)
-   * Code Lists
-   * XSD
+   * [Code Lists](https://github.com/ESPD/ESPD-EDM/wiki/Code-Lists)
+   * [XSD](https://github.com/ESPD/ESPD-EDM/wiki/XSD)
    * Validation
        * Schematron
        * Testbed
@@ -19,13 +19,17 @@
    * Generating Genericode Files
 
 **Release Notes**
-  * v2.1.1
-  * v2.1.0
-  * v2.0.1
-  * v2.0.0
-  * v1.0.2
+  * [v2.1.1]()
+  * [v2.1.0](https://espd-edm.github.io/ESPD-EDM/v2.1.0/release_notes.html#v2-1-0-january-2019)
+  * [v2.0.2](https://espd-edm.github.io/ESPD-EDM/v2.1.0/release_notes.html#v2-0-2-may-2018)
+  * [v2.0.1](https://espd-edm.github.io/ESPD-EDM/v2.1.0/release_notes.html#v2-0-1-1st-february-2018)
+  * [v2.0.0](https://espd-edm.github.io/ESPD-EDM/v2.1.0/release_notes.html#v2-0-0-25th-july-2017)
+  * [v1.0.2](https://espd-edm.github.io/ESPD-EDM/v2.1.0/release_notes.html#v1-0-2-28th-of-july-2016)
    
 **[Working Group Meetings]( https://github.com/ESPD/ESPD-EDM/tree/wgm-reports )**
+
+* 2019-11-28:
+  * [5th WGM Report](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/v2.1.1/FwC10649_ESPD_MS_Meetings_20191128_v1%200.pdf)
 * 2019-09-27:
   * [4th WGM Report](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/v2.1.1/FwC10649_ESPD_MS_Meetings_20190927_v1%200.pdf)
 * 2019-09-10:
