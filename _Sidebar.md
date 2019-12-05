@@ -11,8 +11,8 @@
    * [Code Lists](https://github.com/ESPD/ESPD-EDM/wiki/Code-Lists)
    * [XSD](https://github.com/ESPD/ESPD-EDM/wiki/XSD)
    * [Validation](https://github.com/ESPD/ESPD-EDM/wiki/Validation)
-       * [Schematron](https://github.com/ESPD/ESPD-EDM/wiki/Schematron)
-       * [Testbed](https://github.com/ESPD/ESPD-EDM/wiki/Testbed)
+       * [Schematron](https://github.com/ESPD/ESPD-EDM/wiki/Validation#schematron)
+       * [Testbed](https://github.com/ESPD/ESPD-EDM/wiki/Validation#interoperability-testbed)
 
 **Additional Tools**
    * XML Examples
