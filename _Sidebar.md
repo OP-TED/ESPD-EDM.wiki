@@ -10,9 +10,9 @@
    * [Criteria](https://github.com/ESPD/ESPD-EDM/wiki/Criteria)
    * [Code Lists](https://github.com/ESPD/ESPD-EDM/wiki/Code-Lists)
    * [XSD](https://github.com/ESPD/ESPD-EDM/wiki/XSD)
-   * Validation
-       * Schematron
-       * Testbed
+   * [Validation](https://github.com/ESPD/ESPD-EDM/wiki/Validation)
+       * [Schematron](https://github.com/ESPD/ESPD-EDM/wiki/Schematron)
+       * [Testbed](https://github.com/ESPD/ESPD-EDM/wiki/Testbed)
 
 **Additional Tools**
    * XML Examples
