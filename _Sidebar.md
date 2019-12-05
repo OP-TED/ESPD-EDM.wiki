@@ -19,7 +19,7 @@
    * Generating Genericode Files
 
 **Release Notes**
-  * [v2.1.1]()
+  * [v2.1.1](https://espd.github.io/ESPD-EDM/v2.1.1/release_notes.html#v2-1-1-december-2019)
   * [v2.1.0](https://espd-edm.github.io/ESPD-EDM/v2.1.0/release_notes.html#v2-1-0-january-2019)
   * [v2.0.2](https://espd-edm.github.io/ESPD-EDM/v2.1.0/release_notes.html#v2-0-2-may-2018)
   * [v2.0.1](https://espd-edm.github.io/ESPD-EDM/v2.1.0/release_notes.html#v2-0-1-1st-february-2018)
