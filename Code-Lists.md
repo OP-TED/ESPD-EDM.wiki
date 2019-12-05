@@ -4,4 +4,4 @@ A number of information elements values are constrained (or should be constraine
 
 The spread-sheet containing the Code Lists can be access in [./dist/cl/ods](https://github.com/ESPD/ESPD-EDM/tree/2.1.1/docs/src/main/asciidoc/dist/cl/ods) repository folder, while all the genericode files are located in the [./dist/cl/gc](https://github.com/ESPD/ESPD-EDM/tree/2.1.1/docs/src/main/asciidoc/dist/cl/gc) other one.
 
-For more information about the Code Lists in ESPD-EDM, refer to the [Annex II Code lists used in ESPD](https://espd.github.io/ESPD-EDM/v2.1.1/xml_guide.html#annex-ii-code-lists-used-in-espd) of the online documentation. You may also find useful [The ESPDint BIS Document](http://wiki.ds.unipi.gr/display/ESPDInt/BIS+41+-+ESPD+V2.1.0#BIS41-ESPDV2.1.0-CodeLists)
+For more information about the Code Lists in ESPD-EDM, refer to the [Annex II Code lists used in ESPD](https://espd.github.io/ESPD-EDM/v2.1.1/xml_guide.html#annex-ii-code-lists-used-in-espd) of the online documentation. You may also find useful [The ESPDint BIS Document](http://wiki.ds.unipi.gr/display/ESPDInt/BIS+41+-+ESPD+V2.1.0#BIS41-ESPDV2.1.0-CodeLists).
