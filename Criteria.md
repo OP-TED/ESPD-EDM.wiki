@@ -20,4 +20,4 @@ In order to point at the related legislation of the Criterion the ESPD-EDM uses 
 * cbc:Article.
 * cbc:URL.
 
-For more information about the matter and to check some examples, please check the [IV. Section](https://espd-edm.github.io/xml_guide.html#iv-2-legislation) of the online documentation.
+For more information about the matter and to check some examples, please check the [IV. Section](https://espd.github.io/ESPD-EDM/v2.1.1/xml_guide.html#iv-2-legislation) of the online documentation.
