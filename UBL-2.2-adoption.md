@@ -1,4 +1,4 @@
-One important difference of the latest v2.1.0 and this very v2.1.1 in respect of the previous versions of the ESPD-EDM is that the XSD Schemas used for the XML implementation of the Request and Response documents have been developed by OASIS UBL (ISO/IEC 19845) in close collaboration with the European Commission (EC).
+One important difference of the latest v2.1.0 and the new v2.1.1 in respect of the previous versions of the ESPD-EDM is that the XSD Schemas used for the XML implementation of the Request and Response documents have been developed by OASIS UBL (ISO/IEC 19845) in close collaboration with the European Commission (EC).
 
 The results of such collaboration have been included in the version 2.2 of UBL.
 
