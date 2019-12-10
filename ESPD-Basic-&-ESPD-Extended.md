@@ -16,4 +16,4 @@ Thus, in the case of exclusion grounds, the Member States can define in eCertis 
 
 In  the case of selection criteria, the contracting authority may introduce requirements for certain requirements (e.g. regarding turnovers, financial ratios, or references) to specify expected minimum amounts, specific types of ratios, minimum number of references, or other requirements).
 
- For further details on how to specify the type of ESPD in an XML instance refer to section [III. The ESPD Request document](https://espd-edm.github.io/xml_guide.html#i-4-regulated-and-self-contained-espds) of the online documentation.
+ For further details on how to specify the type of ESPD in an XML instance refer to section [III. The ESPD Request document](https://espd.github.io/ESPD-EDM/v2.1.1/xml_guide.html#i-4-basic-and-extended-espds) of the online documentation.
