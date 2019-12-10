@@ -6,9 +6,9 @@ A **Basic ESPD** usually refers to documents and information that are external; 
 
 **Basic ESPDs** do work with only two type of properties, CAPTION and QUESTION.  
 
-In a **Extended ESPD** all the information needed for an ESPD Request is either contained in other parts of the document or the document refers to the authentic online source from where to obtain it. Thus, the criteria and requirements that are particular to the MS or to the contracting authority, generic to all Procurement Procedures or particular of the Procurement Procedure, are explicitly mentioned or defined in the ESPD Request document.
+In an **Extended ESPD** all the information needed for an ESPD Request is either contained in other parts of the document or the document refers to the authentic online source from where to obtain it. Thus, the criteria and requirements that are particular to the MS or to the contracting authority, generic to all Procurement Procedures or particular of the Procurement Procedure, are explicitly mentioned or defined in the ESPD Request document.
 
-Additionally, in a **Extended ESPD** the Member State and the contracting authority are able to introduce requirements that are particular to the national legislation or the procurement procedure. Extended ESPDs confer the contracting authorities a greater flexibility when preparing their ESPD Request documents.
+Additionally, in an **Extended ESPD** the Member State and the contracting authority are able to introduce requirements that are particular to the national legislation or the procurement procedure. Extended ESPDs confer the contracting authorities a greater flexibility when preparing their ESPD Request documents.
 
 **Extended ESPDs** do work with three type of properties, CAPTION, **REQUIREMENT** and QUESTION.
 
