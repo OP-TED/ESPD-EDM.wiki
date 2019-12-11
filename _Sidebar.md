@@ -15,8 +15,10 @@
 
 **Additional Tools**
 <details><summary>see more</summary>
+
    * [Generating XML Examples](https://github.com/ESPD/ESPD-EDM/wiki/Generating-XML-Examples)
    * [Generating Genericode Files](https://github.com/ESPD/ESPD-EDM/wiki/Generating-Genericode-Files)
+</details>
 
 **Release Notes**
   * [v2.1.1](https://espd.github.io/ESPD-EDM/v2.1.1/release_notes.html#v2-1-1-december-2019)
