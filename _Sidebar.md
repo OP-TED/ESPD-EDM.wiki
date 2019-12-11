@@ -14,7 +14,8 @@
        * [Testbed](https://github.com/ESPD/ESPD-EDM/wiki/Validation#interoperability-testbed)
 
 **Additional Tools**
-   * [XML Examples](https://github.com/ESPD/ESPD-EDM/tree/2.1.1/docs/src/main/asciidoc/dist/xml)
+<details><summary>see more</summary>
+   * [Generating XML Examples](https://github.com/ESPD/ESPD-EDM/wiki/Generating-XML-Examples)
    * [Generating Genericode Files](https://github.com/ESPD/ESPD-EDM/wiki/Generating-Genericode-Files)
 
 **Release Notes**
