@@ -1,4 +1,4 @@
-The fact of presenting the data structures as a spread-sheet book had an additional reason: **to use the spread-sheet as an elementary prototype tool to generate the XML instances of the criteria for the ESPD Request and ESDP Response documents**.
+The fact of presenting the ESPD data structures as a spread-sheet book had an additional reason: **to use the spread-sheet as an elementary prototype tool to generate the XML instances of the criteria for the ESPD Request and ESDP Response documents**.
 
 Thus the folder [dist/xslt/ODS](https://github.com/ESPD/ESPD-EDM/tree/2.1.1/docs/src/main/asciidoc/dist/xslt/ODS%20Data%20Structures%20to%20ESPD%20XML) Data Structures to ESPD XML contains four XSL style-sheets that facilitate the generation of the complete set of criteria required in an ESDP Request or in an ESDP Response XML file.
 
