@@ -1,6 +1,7 @@
 **[Introduction](https://github.com/ESPD/ESPD-EDM/wiki#introduction)**
    * [Road Map](https://github.com/ESPD/ESPD-EDM/wiki#road-map)
    * [The Directive](https://github.com/ESPD/ESPD-EDM/wiki#the-directive)
+   * [New Working Group Meeting (19th of May)](https://github.com/ESPD/ESPD-EDM/wiki#new-working-group-scheduled-19th-of-may)
 
 **Specifications**
    * [UBL 2.2 Adoption](https://github.com/ESPD/ESPD-EDM/wiki/UBL-2.2-adoption)
