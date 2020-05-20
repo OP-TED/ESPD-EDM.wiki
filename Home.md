@@ -35,3 +35,4 @@ If you want to attend but did not receive the invitation via email, please conta
 
 Here the slides used during the meeting: 
 
+[6th ESPD WGM](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/FwC10649_ESPD_MS_Meetings_20200519_v1.0.pdf)
