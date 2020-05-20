@@ -32,3 +32,6 @@ The content of the Wiki is mainly addressed to the development teams from the Me
 A new Working Group Meeting has been scheduled in the context of the next ESPD release. _**The WGM will take place the 19th of May (Tuesday) from 11 am to 12:30 pm**_. 
 
 If you want to attend but did not receive the invitation via email, please contact us to OPESPD@publications.europa.eu for  more information about the meeting. 
+
+Here the slides used during the meeting: 
+
