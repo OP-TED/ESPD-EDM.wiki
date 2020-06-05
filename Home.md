@@ -27,8 +27,3 @@ This Wiki is intended to facilitate the understanding of the model underlying th
 
 The content of the Wiki is mainly addressed to the development teams from the Member States, economic operators, information providers or any other party interested in understanding how the ESPD Exchange Data Model works and how to use it to produce XML instances of ESPD Request and ESPD Response documents.
 
-## New Working Group Scheduled (19th of May)
-
-A new Working Group Meeting has been scheduled in the context of the next ESPD release. _**The WGM will take place the 19th of May (Tuesday) from 11 am to 12:30 pm**_. 
-
-If you want to attend but did not receive the invitation via email, please contact us to OPESPD@publications.europa.eu for  more information about the meeting. 
