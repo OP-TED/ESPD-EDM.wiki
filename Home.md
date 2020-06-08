@@ -44,6 +44,6 @@ Agenda:
 7. [#266](https://github.com/ESPD/ESPD-EDM/issues/266): New criteria in extended 2.1.1 taxonomy in No 66 (CRITERION.DEFENCE.SELECTION.OTHER) and No 67 (CRITERION.UTILITIES.SELECTION.OTHER)
 8. [#267](https://github.com/ESPD/ESPD-EDM/issues/267): criteria No 37, No 38, No 39 – cardinality of references
 
-If you know someone who would be interested please send an email to OPESPD@publications.europa.eu
+If you know someone who would be interested please send an email to OPESPD@publications.europa.eu indicating your name, surname, and organisation. 
 
 
