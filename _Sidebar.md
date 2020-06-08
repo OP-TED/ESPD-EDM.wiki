@@ -30,6 +30,9 @@
   * [v1.0.2](https://espd-edm.github.io/ESPD-EDM/v2.1.0/release_notes.html#v1-0-2-28th-of-july-2016)
    
 **[Working Group Meetings]( https://github.com/ESPD/ESPD-EDM/tree/wgm-reports )**
+* 2020-06-17:
+  * Next meeting: 17 June 2020 10:00 CET
+  * [Agenda](https://github.com/ESPD/ESPD-EDM/issues/271) 
 
 * 2020-05-19:
   * [6th WGM Presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/FwC10649_ESPD_MS_Meetings_20200519_v1.0.pdf)
