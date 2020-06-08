@@ -1,3 +1,11 @@
+## Next Working Group Meeting  Wednesday 17 June 2020 at 10:00h CET
+
+We would like to invite you to join us for the next ESPD data model maintenance working group meeting on: **Wednesday 17 June 2020 at 10:00h CET**
+
+Check out the meeting's agenda [here](https://github.com/ESPD/ESPD-EDM/issues/271)
+
+If you know someone who would be interested please send an email to OPESPD@publications.europa.eu indicating your name, surname, and organisation.
+
 ## Introduction
 Article 59 of the new [Public Procurement Directive 2014/24/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32014L0024) introduced a new concept, the **European Single Procurement Document** (ESPD) which is a self-declaration document intended for preliminary evidence in a public procurement procedure. By mapping out equivalent certificates between Member States, the ESPD replaces certificates issued by public authorities or a third party involved in a procedure. It is thus a valuable facilitator for cross-border participation of a greater number of potential operators in public procurement procedures and a valuable tool for integrating the European Single Market.
 
@@ -27,7 +35,7 @@ This Wiki is intended to facilitate the understanding of the model underlying th
 
 The content of the Wiki is mainly addressed to the development teams from the Member States, economic operators, information providers or any other party interested in understanding how the ESPD Exchange Data Model works and how to use it to produce XML instances of ESPD Request and ESPD Response documents.
 
-## New Working Group Meeting (Wed. 17th of June)
+## Next Working Group Meeting  Wednesday 17 June 2020 at 10:00h CET
 
 We would like to invite you to join us for the next ESPD data model maintenance working group meeting on: **Wednesday 17 June 2020 at 10:00h CET**
 
