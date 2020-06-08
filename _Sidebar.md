@@ -1,5 +1,3 @@
-[**New Working Group Meeting (17th of June)**](https://github.com/ESPD/ESPD-EDM/wiki#next-working-group-meeting--wednesday-17-june-2020-at-1000h-cet)
-
 **[Introduction](https://github.com/ESPD/ESPD-EDM/wiki#introduction)**
    * [Road Map](https://github.com/ESPD/ESPD-EDM/wiki#road-map)
    * [The Directive](https://github.com/ESPD/ESPD-EDM/wiki#the-directive)
@@ -33,7 +31,7 @@
    
 **[Working Group Meetings]( https://github.com/ESPD/ESPD-EDM/tree/wgm-reports )**
 * 2020-06-17:
-  * Next meeting: 17 June 2020 10:00 CET
+  * [Next Meeting: 17th June 2020 10:00 CET](https://github.com/ESPD/ESPD-EDM/wiki#next-working-group-meeting--wednesday-17-june-2020-at-1000h-cet)
   * [Agenda](https://github.com/ESPD/ESPD-EDM/issues/271) 
 
 * 2020-05-19:
