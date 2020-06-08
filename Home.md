@@ -29,7 +29,7 @@ The content of the Wiki is mainly addressed to the development teams from the Me
 
 ## New Working Group Meeting (Wed. 17th of June)
 
-We would like to invite you to join us for the next ESPD data model maintenance working group meeting on: Wednesday 17 June 2020 at 10:00h CET
+We would like to invite you to join us for the next ESPD data model maintenance working group meeting on: **Wednesday 17 June 2020 at 10:00h CET**
 
 Agenda:
 * Approval of the last meeting minutes, published here: https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD_Minutes_MS_Meetings_20200519_v1.0.pdf
