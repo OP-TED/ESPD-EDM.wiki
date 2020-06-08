@@ -1,5 +1,6 @@
+* [**New Working Group Meeting (17th of June)**](https://github.com/ESPD/ESPD-EDM/wiki#next-working-group-meeting--wednesday-17-june-2020-at-1000h-cet)
+
 **[Introduction](https://github.com/ESPD/ESPD-EDM/wiki#introduction)**
-   * [New Working Group Meeting (17th of June)](https://github.com/ESPD/ESPD-EDM/wiki#next-working-group-meeting--wednesday-17-june-2020-at-1000h-cet)
    * [Road Map](https://github.com/ESPD/ESPD-EDM/wiki#road-map)
    * [The Directive](https://github.com/ESPD/ESPD-EDM/wiki#the-directive)
  
