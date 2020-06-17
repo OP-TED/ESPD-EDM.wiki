@@ -1,11 +1,3 @@
-## Next Working Group Meeting  Wednesday 17 June 2020 at 10:00h CET
-
-We would like to invite you to join us for the next ESPD data model maintenance working group meeting on: **Wednesday 17 June 2020 at 10:00h CET**
-
-Check out the meeting's agenda [here](https://github.com/ESPD/ESPD-EDM/issues/271)
-
-If you know someone who would be interested please send an email to OPESPD@publications.europa.eu indicating your name, surname, and organisation.
-
 ## Introduction
 Article 59 of the new [Public Procurement Directive 2014/24/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32014L0024) introduced a new concept, the **European Single Procurement Document** (ESPD) which is a self-declaration document intended for preliminary evidence in a public procurement procedure. By mapping out equivalent certificates between Member States, the ESPD replaces certificates issued by public authorities or a third party involved in a procedure. It is thus a valuable facilitator for cross-border participation of a greater number of potential operators in public procurement procedures and a valuable tool for integrating the European Single Market.
 
@@ -35,23 +27,5 @@ This Wiki is intended to facilitate the understanding of the model underlying th
 
 The content of the Wiki is mainly addressed to the development teams from the Member States, economic operators, information providers or any other party interested in understanding how the ESPD Exchange Data Model works and how to use it to produce XML instances of ESPD Request and ESPD Response documents.
 
-## Next Working Group Meeting  Wednesday 17 June 2020 at 10:00h CET
-
-We would like to invite you to join us for the next ESPD data model maintenance working group meeting on: **Wednesday 17 June 2020 at 10:00h CET**
-
-Agenda:
-* Approval of the last meeting minutes, published here: https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD_Minutes_MS_Meetings_20200519_v1.0.pdf
-* Lots management: continuation of the discussion.
-* Analysis of the following open issues:
-1. [#202](https://github.com/ESPD/ESPD-EDM/issues/202): update criterion No 33 – set up of an economic operator
-2. [#242](https://github.com/ESPD/ESPD-EDM/issues/242): criteria No 7 and No 8 – inconsistencies with Regulation
-3. [#243](https://github.com/ESPD/ESPD-EDM/issues/243): criteria No 9, No 10, No 11, No 24 – have an unnecessary text field
-4. [#249](https://github.com/ESPD/ESPD-EDM/issues/249): missing initial “yes/no” answer for all selection criterion @ Section B and C of Part IV
-5. [#260 to #264](https://github.com/ESPD/ESPD-EDM/issues/260): ProcedureType
-6. [#265](https://github.com/ESPD/ESPD-EDM/issues/265): PropertyDataType in Criterion 30: SC-GENERAl_AVERAGE_TURNOVER
-7. [#266](https://github.com/ESPD/ESPD-EDM/issues/266): New criteria in extended 2.1.1 taxonomy in No 66 (CRITERION.DEFENCE.SELECTION.OTHER) and No 67 (CRITERION.UTILITIES.SELECTION.OTHER)
-8. [#267](https://github.com/ESPD/ESPD-EDM/issues/267): criteria No 37, No 38, No 39 – cardinality of references
-
-If you know someone who would be interested please send an email to OPESPD@publications.europa.eu indicating your name, surname, and organisation. 
 
 
