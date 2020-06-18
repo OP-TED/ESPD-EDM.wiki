@@ -23,11 +23,11 @@
 
 **Release Notes**
   * [v2.1.1](https://espd.github.io/ESPD-EDM/v2.1.1/release_notes.html#v2-1-1-december-2019)
-  * [v2.1.0](https://espd-edm.github.io/ESPD-EDM/v2.1.0/release_notes.html#v2-1-0-january-2019)
-  * [v2.0.2](https://espd-edm.github.io/ESPD-EDM/v2.1.0/release_notes.html#v2-0-2-may-2018)
-  * [v2.0.1](https://espd-edm.github.io/ESPD-EDM/v2.1.0/release_notes.html#v2-0-1-1st-february-2018)
-  * [v2.0.0](https://espd-edm.github.io/ESPD-EDM/v2.1.0/release_notes.html#v2-0-0-25th-july-2017)
-  * [v1.0.2](https://espd-edm.github.io/ESPD-EDM/v2.1.0/release_notes.html#v1-0-2-28th-of-july-2016)
+  * [v2.1.0](https://espd.github.io/ESPD-EDM/v2.1.1/release_notes.html#v2-1-0-january-2019)
+  * [v2.0.2](https://espd.github.io/ESPD-EDM/v2.1.1/release_notes.html#v2-0-2-may-2018)
+  * [v2.0.1](https://espd.github.io/ESPD-EDM/v2.1.1/release_notes.html#v2-0-1-1st-february-2018)
+  * [v2.0.0](https://espd.github.io/ESPD-EDM/v2.1.1/release_notes.html#v2-0-0-25th-july-2017)
+  * [v1.0.2](https://espd.github.io/ESPD-EDM/v2.1.1/release_notes.html#v1-0-2-28th-of-july-2016)
    
 **[Working Group Meetings]( https://github.com/ESPD/ESPD-EDM/tree/wgm-reports )**
 * 2020-06-17:
