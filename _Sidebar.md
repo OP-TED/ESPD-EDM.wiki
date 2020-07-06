@@ -27,9 +27,12 @@
   * [v1.0.2](https://espd.github.io/ESPD-EDM/v2.1.1/release_notes.html#v1-0-2-28th-of-july-2016)
    
 **[Working Group Meetings]( https://github.com/ESPD/ESPD-EDM/tree/wgm-reports )**
+* 2020-07-09:
+  * [8th WGM Presentation]
+  * [8th WGM Report]
 * 2020-06-17:
   * [7th WGM Presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD_OUC_Meetings_20200617_v1.0.1.pdf)
- 
+  * [7th WGM Report](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD_Minutes_OUC_Meetings_20200617_v1.0.pdf)
 * 2020-05-19:
   * [6th WGM Presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/FwC10649_ESPD_MS_Meetings_20200519_v1.0.pdf)
   * [6th WGM Report](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD_Minutes_MS_Meetings_20200519_v1.0.pdf)
