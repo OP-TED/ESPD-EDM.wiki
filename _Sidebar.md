@@ -28,7 +28,7 @@
    
 **[Working Group Meetings]( https://github.com/ESPD/ESPD-EDM/tree/wgm-reports )**
 * 2020-09-03:
-  * 9th WGM Presentation
+  * [9th WGM Presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD_OUC_Meetings_20200903_v1.0.pdf)
   * 9th WGM Report
 * 2020-07-09:
   * [8th WGM Presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD_OUC_Meetings_20200709_v1.0.pdf)
