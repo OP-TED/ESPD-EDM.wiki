@@ -1,6 +1,6 @@
 ## New ESPD-EDM Working Group Meeting
 
-We would like to invite you to join us for the next ESPD data model maintenance working group meeting on: **Thursday 3 September 2020 at 11:00h CET.**
+We would like to invite you to join us for the next ESPD data model maintenance working group meeting on: **Thursday 1st October 2020 at 10:00h CET.**
 
 Check out the agenda of the meeting here: https://github.com/ESPD/ESPD-EDM/issues/276
 
