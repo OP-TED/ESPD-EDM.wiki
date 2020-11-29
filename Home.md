@@ -6,14 +6,6 @@
 
 [//]: # (If you know someone who would be interested please send an email to OPESPD@publications.europa.eu indicating your name, surname, and organisation.)
 
-## ESPD Seminar
-
-We would like to invite you to the **ESPD annual Seminar 2020** on: _**Thursday, 3 December 2020, 10.00-13.00 CET time**_.
-
-**Please register** through this [online form](https://s-6355ac-i.sgizmo.eu/s3/i-7oz7W9tNVx3ZiERQK-136777/?sguid=7oz7W9tNVx3ZiERQK) no later than 1st December 2020. Once registered you will get an email with the link for the event.
-
-
-
 
 
 ## Introduction
