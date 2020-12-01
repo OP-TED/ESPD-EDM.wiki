@@ -10,9 +10,15 @@
 
 The TED ESPD Annual Seminar will take place on: **Thursday, 3 December 2020, 10.00-13.00**
 
+The seminar **can be attended exclusively on-line** through the Webex application using the following link:
+
+* https://europaevent.webex.com/europaevent/onstage/g.php?MTID=e8b2f9fbcba37076750fab4dc47cd8981
+
+**_Password_**: MrYByMDd336
+
 The agenda and supporting documents will be available on the Annual TED ESPD Seminar's website:
 
-https://op.europa.eu/en/web/espd-seminar-2020/home 
+* https://op.europa.eu/en/web/espd-seminar-2020/home 
 
 If you have any questions concerning the seminar please write to OP-EVENTS-REGISTRATION@publications.europa.eu
 
