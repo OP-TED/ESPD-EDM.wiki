@@ -8,7 +8,7 @@
 
 ## TED ESPD Annual Seminar
 
-The TED ESPD Annual Seminar will take place on: **Thursday, 3 December 2020, 10.00-13.00**
+The TED ESPD Annual Seminar took place on: **Thursday, 3 December 2020, 10.00-13.00**
 
 The presentations of the ESPD Annual Seminar can be found here: 
 
