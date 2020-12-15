@@ -16,6 +16,7 @@ The presentations of the ESPD Annual Seminar can be found here:
 
 [eCertis Presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/20201203_annual-espd-seminar_ecertis.pptx)
 
+[ESPD Annual Seminar Minutes ](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/ESPD_TED%20Annual%20Seminar_Minutes_20200312_v1.0.pdf) 
 
 ## Introduction
 Article 59 of the new [Public Procurement Directive 2014/24/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32014L0024) introduced a new concept, the **European Single Procurement Document** (ESPD) which is a self-declaration document intended for preliminary evidence in a public procurement procedure. By mapping out equivalent certificates between Member States, the ESPD replaces certificates issued by public authorities or a third party involved in a procedure. It is thus a valuable facilitator for cross-border participation of a greater number of potential operators in public procurement procedures and a valuable tool for integrating the European Single Market.
