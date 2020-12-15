@@ -29,7 +29,9 @@
 **ESPD Annual Seminar**
 * [ESPD Evolution presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/ESPD_2020_Seminar_Full_Presentation_v1.0.pptx) 
 * [eCertis Presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/20201203_annual-espd-seminar_ecertis.pptx)
-   
+* [ESPD Annual Seminar Minutes ](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/ESPD_TED%20Annual%20Seminar_Minutes_20200312_v1.0.pdf) 
+
+ 
 **[Working Group Meetings]( https://github.com/ESPD/ESPD-EDM/tree/wgm-reports )**
 * 2020-10-29:
   * [11th WGM Presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD_OUC_Meetings_20201029_v1.0.pdf)
