@@ -27,9 +27,10 @@
   * [v1.0.2](https://espd.github.io/ESPD-EDM/v2.1.1/release_notes.html#v1-0-2-28th-of-july-2016)
 
 **ESPD Annual Seminar**
+* [ESPD Annual Seminar Minutes ](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/ESPD_TED%20Annual%20Seminar_Minutes_20200312_v1.0.pdf) 
 * [ESPD Evolution Presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/ESPD_2020_Seminar_Full_Presentation_v1.0.pptx) 
 * [eCertis Presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/20201203_annual-espd-seminar_ecertis.pptx)
-* [ESPD Annual Seminar Minutes ](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/ESPD_TED%20Annual%20Seminar_Minutes_20200312_v1.0.pdf) 
+
 
  
 **[Working Group Meetings]( https://github.com/ESPD/ESPD-EDM/tree/wgm-reports )**
