@@ -22,6 +22,7 @@
 </details>
 
 **Release Notes**
+  * [v3.0.0](https://espd.github.io/ESPD-EDM/v3.0.0/release_notes.html)
   * [v2.1.1](https://espd.github.io/ESPD-EDM/v2.1.1/release_notes.html#v2-1-1-december-2019)
   * [v2.0.2](https://espd.github.io/ESPD-EDM/v2.1.1/release_notes.html#v2-0-2-may-2018)
   * [v1.0.2](https://espd.github.io/ESPD-EDM/v2.1.1/release_notes.html#v1-0-2-28th-of-july-2016)
