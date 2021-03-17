@@ -5,6 +5,7 @@
 
 **Specifications**
    * [UBL 2.2 Adoption](https://github.com/ESPD/ESPD-EDM/wiki/UBL-2.2-adoption)
+      * [UBL Related Information](https://github.com/ESPD/ESPD-EDM/wiki/UBL-2.3-adoption#ubl-related-information)
       * [Distribution Package](https://github.com/ESPD/ESPD-EDM/wiki/UBL-2.2-adoption#distribution-package)
    * [Criteria](https://github.com/ESPD/ESPD-EDM/wiki/Criteria)
    * [Code Lists](https://github.com/ESPD/ESPD-EDM/wiki/Code-Lists)
