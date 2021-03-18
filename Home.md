@@ -25,27 +25,18 @@ The European Commission (EC) has developed a data model and 'semantic assets' fo
 
 ## Road Map
 
-![ESPD Developing timeline](https://github.com/ESPD/ESPD-EDM/blob/gh-pages/v2.1.1/images/ESPD_Meter_December_19.PNG)
+![ESPD Developing timeline](https://espd.github.io/ESPD-EDM/v3.0.0/images/ESPDRoadmap.png)
 
-### v2.1.1 release (December 13th 2019)
+### v3.0.0 Release (March 2021)
 
-v2.1.1 focuses mainly on correcting minor errors and implementing the backwards-compatible-changes suggested by Member States and other Stakeholders in the ESPD-EDM in the GitHub [issues](https://github.com/ESPD/ESPD-EDM/issues) workspace.
-
-**ESPD nomenclature** for, now former, **ESPD Regulated** and **ESPD Self-Contained** has been **changed** to **ESPD Basic** and **Extended**, respectively.
+This new version of the ESPD-EDM aims to align the logic to eForms for future alignment and their joint usage in procurement. With the same purpose, the ESPD-EDM has updated the UBL version to 2.3. 
+For more information regarding the release, please refer to the [release notes](https://espd.github.io/ESPD-EDM/v3.0.0/release_notes.html). 
 
 ## The Directive
 
 The model, named ESPD-EDM (standing for European Single Procurement Document - Exchange Data Model) is regulated by the above-mentioned [Public Procurement Directive 2014/24/EC](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32014L0024) and the [Commission Implementing Regulation (EU) 2016/7](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0007).
 
-The EMD defines two electronic (XML) documents:
-
-The **ESPD Request**, a document providing information about the contracting authority, the procurement procedure and the exclusion and selection criteria established for the procurement procedure. For more information about it, please refer to [III. The ESPD Request Document](https://espd-edm.github.io/xml_guide.html#iii-the-espd-request-document) section of the online documentation.
-
-The **ESPD Response**, the document that is filled-in by the Economic Operators stating whether they fulfil or not the criteria required in the ESPD Request, and providing the sources where evidences can be obtained to prove that the criteria are met.
-
 This Wiki is intended to facilitate the understanding of the model underlying the implementation of the ESPD Request and ESPD Response XML documents. For that purpose, examples and rules relating to how the content of ESPD XML document should look like and be processed are provided.
-
-The content of the Wiki is mainly addressed to the development teams from the Member States, economic operators, information providers or any other party interested in understanding how the ESPD Exchange Data Model works and how to use it to produce XML instances of ESPD Request and ESPD Response documents.
 
 
 
