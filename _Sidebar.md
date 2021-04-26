@@ -36,7 +36,7 @@
 **[Working Group Meetings]( https://github.com/ESPD/ESPD-EDM/tree/wgm-reports )**
 * 2021-03-31: 
   * [14th WGM Presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD_OUC_Meetings_20210331_v1.0.pdf)
-  * 14th WGM Report
+  * [14th WGM Report](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD_Minutes_OUC_Meetings_20210331_v1.0.pdf)
 
 
 
