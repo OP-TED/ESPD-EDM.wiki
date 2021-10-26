@@ -15,7 +15,7 @@ These business rules can be typified as:
 
 * **Other validations** that an XSD cannot do: e.g. Validates that one of the nodes has at least 1 child.
 
-For more information about the Schematron Architecture in ESPD-EDM, refer to [Section 7.Validation](https://espd.github.io/ESPD-EDM/v3.0.0/xml_technical_handbook.html#7-validation) of the online documentation ([Technical Handbook](https://espd.github.io/ESPD-EDM/v3.0.0/xml_technical_handbook.html)).
+For more information about the Schematron Architecture in ESPD-EDM, refer to [Section 7.Validation](https://docs.ted.europa.eu/ESPD-EDM/3.0.0/xml_technical_handbook.html#_7_validation) of the online documentation ([Technical Handbook](https://docs.ted.europa.eu/ESPD-EDM/3.0.0/xml_technical_handbook.html)).
 
 ### Interoperability TestBed
 
