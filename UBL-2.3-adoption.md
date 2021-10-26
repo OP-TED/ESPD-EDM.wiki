@@ -13,9 +13,9 @@ Technical resources and tools are freely available for its use and re purpose by
 
 ## Distribution Package
 
-All the semantic assets needed to implement ESPD electronic documents are organised in a [distribution package](https://github.com/ESPD/ESPD-EDM/tree/3.0.0/docs/src/main/asciidoc/dist). The content of this folder is organised as follows:
+All the semantic assets needed to implement ESPD electronic documents are organised in a [distribution package](https://github.com/OP-TED/ESPD-EDM/tree/37fcfc29bfd031293b0b65f1d51c68494039c3fc/docs/src/main/asciidoc/modules/ROOT/dist). The content of this folder is organised as follows:
 
-![Distribution Package is as follows](https://github.com/ESPD/ESPD-EDM/blob/3.0.0/docs/src/main/asciidoc/images/Distribution_package.png)
+![Distribution Package is as follows](https://github.com/OP-TED/ESPD-EDM/blob/37fcfc29bfd031293b0b65f1d51c68494039c3fc/docs/src/main/asciidoc/modules/ROOT/images/Distribution_package.jpg)
 
 * **cl**: reference data (codelists) used by the XML instances. It also contains a spread-sheet with all the ESPD criteria structured. This spread-sheet can be used to automatically generate ESPD XML instances.
 * **doc**: contains this document (and other documents to support developers);
@@ -24,4 +24,4 @@ All the semantic assets needed to implement ESPD electronic documents are organi
 * **xml**: samples of ESPD XML instances for illustrative and testing purposes;
 * **xsd**: the UBL-2.3 XSD Schemas, documented (annotated) version;
 * **xsdrt**: the UBL-2.3 XSD Schemas, runtime version;
-* **xslt**: transformation stylesheets used to generate basic sample XML instances from the criteria defined in spreadsheets ESPD data structures (see folder [dist/cl](https://github.com/ESPD/ESPD-EDM/tree/3.0.0/docs/src/main/asciidoc/dist/cl)).
+* **xslt**: transformation stylesheets used to generate basic sample XML instances from the criteria defined in spreadsheets ESPD data structures (see folder [dist/cl](https://github.com/OP-TED/ESPD-EDM/tree/37fcfc29bfd031293b0b65f1d51c68494039c3fc/docs/src/main/asciidoc/modules/ROOT/dist/cl)).
