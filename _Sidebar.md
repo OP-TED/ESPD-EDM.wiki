@@ -27,10 +27,10 @@
 </details>
 
 **Release Notes**
-  * [v3.0.0](https://espd.github.io/ESPD-EDM/v3.0.0/release_notes.html)
-  * [v2.1.1](https://espd.github.io/ESPD-EDM/v2.1.1/release_notes.html#v2-1-1-december-2019)
-  * [v2.0.2](https://espd.github.io/ESPD-EDM/v2.1.1/release_notes.html#v2-0-2-may-2018)
-  * [v1.0.2](https://espd.github.io/ESPD-EDM/v2.1.1/release_notes.html#v1-0-2-28th-of-july-2016)
+  * [v3.0.0](https://docs.ted.europa.eu/ESPD-EDM/3.0.0/release_notes.html)
+  * [v2.1.1](https://docs.ted.europa.eu/ESPD-EDM/2.1.1/release_notes.html)
+  * [v2.0.2](https://docs.ted.europa.eu/ESPD-EDM/2.0.2/release_notes.html)
+  * [v1.0.2](https://docs.ted.europa.eu/ESPD-EDM/3.0.0/release_notes.html#_v1_0_2_28th_of_july_2016)
 
 **ESPD Annual Seminar**
 * [ESPD Annual Seminar Minutes ](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/ESPD_TED%20Annual%20Seminar_Minutes_20200312_v1.0.pdf) 
