@@ -1,5 +1,5 @@
 **ESPD-EDM UML Data Model**
-   * Data Model Diagram in HTML
+   * [Data Model Diagram in HTML](http://docs.ted.europa.eu/ESPD-EDM/data-model/html-dataModel/)
    * [Data Model eap file](https://github.com/OP-TED/ESPD-EDM/blob/master/data-model/ESPD_EDM_DataModel_TOV-BOV.eapx)
 
 
