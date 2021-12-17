@@ -41,7 +41,7 @@
   * [eCertis Presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/20201203_annual-espd-seminar_ecertis.pptx)
 
 
-**[Working Group Meetings]( https://github.com/ESPD/ESPD-EDM/tree/wgm-reports )**
+**[Working Group Meetings]**
 
 * 2021-10-28:
   * [18th WGM Presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD_OUC_Meetings_20211028_v1.0.pdf)
