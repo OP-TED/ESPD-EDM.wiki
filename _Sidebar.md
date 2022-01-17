@@ -33,11 +33,11 @@
 
 **ESPD Annual Seminar**
 * 2021:
-  * [ESPD Annual Seminar Minutes]
+  * [ESPD Annual Seminar Report]
   * [ESPD Annual Seminar Video](https://www.youtube.com/watch?v=42wnvaMihvI)
   * [ESPD Annual Seminar Presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/2021_ESPD_Annual_Seminar_Presentation.pdf)
 * 2020:
-  * [ESPD Annual Seminar Minutes ](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/ESPD_TED%20Annual%20Seminar_Minutes_20200312_v1.0.pdf) 
+  * [ESPD Annual Seminar Report](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/ESPD_TED%20Annual%20Seminar_Minutes_20200312_v1.0.pdf) 
   * [ESPD Evolution Presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/ESPD_2020_Seminar_Full_Presentation_v1.0.pptx) 
   * [eCertis Presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/20201203_annual-espd-seminar_ecertis.pptx)
 
