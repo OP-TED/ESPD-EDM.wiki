@@ -45,7 +45,7 @@
 
 * 2021-10-28:
   * [18th WGM Presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD_OUC_Meetings_20211028_v1.0.pdf)
-  * [18th WGM Report]
+  * [18th WGM Report](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD_Minutes_OUC_Meetings_20211007_fv.pdf)
 
 * 2021-10-07:
   * [17th WGM Presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD_OUC_Meetings_20211007_v1.0.pdf)
