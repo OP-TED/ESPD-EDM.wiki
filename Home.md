@@ -6,12 +6,16 @@ The European Commission (EC) has developed a data model and 'semantic assets' fo
 
 ## Road Map
 
-![ESPD Developing timeline](https://github.com/OP-TED/ESPD-EDM/blob/37fcfc29bfd031293b0b65f1d51c68494039c3fc/docs/src/main/asciidoc/modules/ROOT/images/ESPDRoadmap.jpg)
+![image](https://user-images.githubusercontent.com/98598774/154994175-df1c0619-de89-453e-8418-12abb8db15a9.png)
 
-### v3.0.0 Release (April 2021)
 
-This new version of the ESPD-EDM aims to align the logic to eForms for future alignment and their joint usage in procurement. With the same purpose, the ESPD-EDM has updated the UBL version to 2.3. 
-For more information regarding the release, please refer to the [release notes](https://github.com/OP-TED/ESPD-EDM/blob/37fcfc29bfd031293b0b65f1d51c68494039c3fc/docs/src/main/asciidoc/modules/ROOT/pages/release_notes.adoc). 
+### v3.0.1 Release (February 2022)
+
+This new version of the ESPD-EDM is a patch release which focuses on:
+* reorganisation of the GitHub repository
+* updating the online documentation as well as the xml example files
+* provide a conceptual model specification
+For more information regarding the release, please refer to the [release notes](https://docs.ted.europa.eu/ESPD-EDM/3.0.1/release_notes.html). 
 
 ## The Directive
 
