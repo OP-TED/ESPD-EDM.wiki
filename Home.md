@@ -15,6 +15,7 @@ This new version of the ESPD-EDM is a patch release which focuses on:
 * reorganisation of the GitHub repository
 * updating the online documentation as well as the xml example files
 * provide a conceptual model specification
+
 For more information regarding the release, please refer to the [release notes](https://docs.ted.europa.eu/ESPD-EDM/3.0.1/release_notes.html). 
 
 ## The Directive
