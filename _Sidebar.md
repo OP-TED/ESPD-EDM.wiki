@@ -25,11 +25,11 @@
    * [Generating Genericode Files](https://github.com/ESPD/ESPD-EDM/wiki/Generating-Genericode-Files)
 </details>
 
-**Release Notes**
-  * [v3.0.0](https://docs.ted.europa.eu/ESPD-EDM/3.0.0/release_notes.html)
-  * [v2.1.1](https://docs.ted.europa.eu/ESPD-EDM/2.1.1/release_notes.html)
-  * [v2.0.2](https://docs.ted.europa.eu/ESPD-EDM/2.0.2/release_notes.html)
-  * [v1.0.2](https://docs.ted.europa.eu/ESPD-EDM/3.0.0/release_notes.html#_v1_0_2_28th_of_july_2016)
+[//]: <> (**Release Notes**)
+[//]: <> (  * [v3.0.0]https://docs.ted.europa.eu/ESPD-EDM/3.0.0/release_notes.html)
+[//]: <> (  * [v2.1.1]https://docs.ted.europa.eu/ESPD-EDM/2.1.1/release_notes.html)
+[//]: <> (  * [v2.0.2]https://docs.ted.europa.eu/ESPD-EDM/2.0.2/release_notes.html)
+[//]: <> (  * [v1.0.2]https://docs.ted.europa.eu/ESPD-EDM/3.0.0/release_notes.html#_v1_0_2_28th_of_july_2016)
 
 
 [//]: <> (**ESPD Annual Seminar**)
