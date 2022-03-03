@@ -35,8 +35,9 @@
 
 [//]: <> (**ESPD Annual Seminar**)
 
-* 2021:
-  * [ESPD Annual Seminar Report](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/ESPD_Seminar_Report_20211202.pdf)
+[//]: <> (* 2021:)
+
+[//]: <> (  * [ESPD Annual Seminar Report](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/ESPD_Seminar_Report_20211202.pdf))
   * [ESPD Annual Seminar Video](https://www.youtube.com/watch?v=42wnvaMihvI)
   * [ESPD Annual Seminar Presentation](https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/2021_ESPD_Annual_Seminar_Presentation.pdf)
 * 2020:
