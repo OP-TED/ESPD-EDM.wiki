@@ -32,9 +32,9 @@
   * [v1.0.2](https://docs.ted.europa.eu/ESPD-EDM/3.0.0/release_notes.html#_v1_0_2_28th_of_july_2016)
 
 
-[//]: <> (**ESPD Annual Seminar**
-* 2021:
-  * [ESPD Annual Seminar Report]https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/ESPD_Seminar_Report_20211202.pdf)
+[//]: <> (**ESPD Annual Seminar**)
+[//]: <> (* 2021:)
+[//]: <> (  * [ESPD Annual Seminar Report]https://github.com/ESPD/ESPD-EDM/blob/wgm-reports/ESPD%20Annual%20Seminar/ESPD_Seminar_Report_20211202.pdf)
 
 
   * [ESPD Annual Seminar Video](https://www.youtube.com/watch?v=42wnvaMihvI)
