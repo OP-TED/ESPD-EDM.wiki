@@ -25,6 +25,8 @@
    * [Generating Genericode Files](https://github.com/ESPD/ESPD-EDM/wiki/Generating-Genericode-Files)
 </details>
 
+[//]: <> (Sections "Release Notes", "ESPD Annual Seminar" and "Working Group Meetings" have been hidden in the wiki. "ESPD Annual Seminar" and "Working Group Meetings" information has been moved to the ESPD-EDM Open User Community Reports webpage - https://docs.ted.europa.eu/espd-ouc/index.html)
+
 [//]: <> (**Release Notes**)
 [//]: <> (  * [v3.0.0]https://docs.ted.europa.eu/ESPD-EDM/3.0.0/release_notes.html)
 [//]: <> (  * [v2.1.1]https://docs.ted.europa.eu/ESPD-EDM/2.1.1/release_notes.html)
