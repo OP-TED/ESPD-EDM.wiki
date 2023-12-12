@@ -1,5 +1,5 @@
 **ESPD-EDM UML Data Model**
-   * [Data Model eap file](https://github.com/OP-TED/ESPD-EDM/blob/master/data-model/ESPD_EDM_DataModel_TOV-BOV.eapx)
+   * [Data Model eap file](https://github.com/OP-TED/ESPD-EDM/blob/master/conceptual-model/ESPD_CM.eapx)
 
 
 **[Introduction](https://github.com/ESPD/ESPD-EDM/wiki#introduction)**
